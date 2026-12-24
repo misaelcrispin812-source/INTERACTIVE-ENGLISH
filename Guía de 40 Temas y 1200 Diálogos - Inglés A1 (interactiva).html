@@ -405,7 +405,7 @@ body.mobile-mode.controls-hidden #mobile-show{display:block;
 <b>✍ Guía A1 interactiva</b>
 <span class="level-menu"><span class="lvllabel">Nivel:</span>
 <a class="lvl active" href="Gu%C3%ADa%20de%2040%20Temas%20y%201200%20Di%C3%A1logos%20-%20Ingl%C3%A9s%20A1%20%28interactiva%29.html" title="Guía A1 (esta guía)">A1</a>
-<a class="lvl" href="Gu%C3%ADa%20de%2040%20Temas%20y%201200%20Di%C3%A1logos%20-%20Ingl%C3%A9s%20A2%20%28interactiva%29.html" title="Abrir la guía A2">A2</a>
+<a class="lvl" href="#embedded-other" title="Abrir la guía A2 incluida en esta página">A2</a>
 </span>
 <span>Texto:</span>
 <button class="sw" data-color="#0f172a" style="background:#0f172a" title="Negro"></button>
@@ -2339,8 +2339,9 @@ window.EXTRA_CTX2_DATA={"t2k1": "<b>Good afternoon</b> = Buenas tardes. Expresi�
  }
  document.querySelectorAll('.level-menu .lvl').forEach(function(a){
   a.addEventListener('click',function(e){
-   if(location.protocol==='content:' || location.protocol==='file:'){
-    e.preventDefault();showOther();
+   if(a.textContent.trim()==='A2'){
+    e.preventDefault();
+    showOther();
    }
   });
  });
